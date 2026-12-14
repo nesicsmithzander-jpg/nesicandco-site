@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nesic & Co Research</title>
+<meta name="description" content="Nesic & Co Research: the scripts Zander Nesic-Smith uses to decide which products Nesic & Co sells.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --ink:#1b263b; --muted:#5b6475; --line:#e3e6ec; --bg:#fafbfc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+  header, main, footer { max-width:720px; margin:0 auto; padding:0 24px; }
+  header { display:flex; align-items:center; gap:14px; padding-top:40px; }
+  header img { width:48px; height:48px; border-radius:8px; }
+  header strong { font-size:20px; }
+  h1 { font-size:32px; line-height:1.2; margin:44px 0 16px; }
+  h2 { font-size:20px; margin:38px 0 8px; }
+  p, li { color:#2b3448; }
+  ul { padding-left:20px; }
+  li { margin-bottom:6px; }
+  table { border-collapse:collapse; width:100%; margin:14px 0 6px; background:#fff; border:1px solid var(--line); }
+  th, td { text-align:left; padding:9px 14px; border-bottom:1px solid var(--line); font-size:16px; }
+  th { color:var(--muted); font-weight:600; }
+  .note { font-size:14px; color:var(--muted); }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px 22px; margin:24px 0; }
+  a { color:#1d4ed8; }
+  footer { border-top:1px solid var(--line); margin-top:56px; padding-top:20px; padding-bottom:40px; font-size:14px; color:var(--muted); }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.png" alt="Nesic & Co logo">
+  <strong>Nesic &amp; Co</strong>
+</header>
+<main>
+  <h1>Nesic &amp; Co Research</h1>
+  <p>I'm Zander. Nesic &amp; Co is my e-commerce business, run out of Sydney. Before I put money into stock, I want to know two things: are people already searching for the product, and are its sales actually moving? Nesic &amp; Co Research is the set of scripts I use to answer both.</p>
+
+  <h2>A real example</h2>
+  <p>In December 2026 I checked three products in Google's Keyword Planner. Here's how often Australians search for each one in a month:</p>
+  <table>
+    <tr><th>Product</th><th>Searches a month (Australia)</th></tr>
+    <tr><td>Stud finder</td><td>10,000 to 100,000</td></tr>
+    <tr><td>Heated eye mask</td><td>1,000 to 10,000</td></tr>
+    <tr><td>Hand antiperspirant</td><td>100 to 1,000</td></tr>
+  </table>
+  <p class="note">Source: Google Ads Keyword Planner, December 2025 to November 2026.</p>
+  <p>The stud finder market is roughly a hundred times bigger than the hand antiperspirant one. A number like that decides whether a product stays on my list. Doing it by hand for three products is fine. Doing it for a few thousand is why I'm connecting to the Google Ads API.</p>
+
+  <h2>What the scripts do</h2>
+  <ul>
+    <li>Record sales for the same group of about 2,300 products on TikTok Shop, Amazon and AliExpress, so I can see what's rising now, not what was popular last year.</li>
+    <li>Ask Google Ads for search volumes on each product's main keywords, in Australia, the US and the UK.</li>
+    <li>Read reports from my own Google Merchant Center account.</li>
+    <li>Line the two up. If searches are climbing and sales are moving too, the product makes the shortlist.</li>
+  </ul>
+
+  <h2>Who uses it</h2>
+  <p>Just me. There's no sign-up and nothing to download. The scripts run on my own computers and only connect to Google accounts I own.</p>
+
+  <div class="card">
+    <strong>Google data</strong>
+    <p style="margin:6px 0 0">The scripts only read data. They don't create ads, change campaigns or spend money, and I never sell or share Google data. The details are in the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+
+  <h2>Contact</h2>
+  <p>Zander Nesic-Smith<br>
+  <a href="mailto:zander@nesicandco.com.au">zander@nesicandco.com.au</a><br>
+  Sydney, NSW</p>
+</main>
+<footer>
+  Nesic &amp; Co · ABN 79 227 702 973 · <a href="privacy.html">Privacy policy</a>
+</footer>
+</body>
+</html>
